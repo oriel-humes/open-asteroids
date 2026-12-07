@@ -49,7 +49,7 @@ Astronomical images returned from telescopes are typically stored using the Flex
 5. Answer the following questions:
     - What can you say about the orbit of this asteroid, based on these results? What is the physical meaning of each orbital element?
     - What dynamical class does this asteroid belong to?
-    - Sketch, plot, or otherwise visualize the orbit of the asteroid relative to the orbits of the planets.
+    - Sketch, plot, or otherwise visualize (e.g. [JPL Horizon's visualizer](https://ssd.jpl.nasa.gov/tools/orbit_diagram.html)) the orbit of the asteroid relative to the orbits of the planets. 
     - How big are the uncertainties on the orbital parameters? How do the estimated uncertainties change as additional datapoints are included?
 
 ## Discussion Questions
